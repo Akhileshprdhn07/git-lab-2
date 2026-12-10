@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-This is the main branch version. 
-=======
-This is the feature branch version. 
->>>>>>> feature-update
+This is the resolved version combining changes from the main and feature branches.
