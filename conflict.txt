@@ -1,0 +1,1 @@
+This is the resolved version combining changes from the main and feature branches.
